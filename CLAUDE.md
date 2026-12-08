@@ -2,8 +2,7 @@
 
 Scripts Python independentes, cada um gera uma imagem ou vídeo. Repositório git (ramo `master`),
 licença MIT (`LICENSE`). Commit e push só com aprovação explícita do utilizador.
-Neste PC usa-se `python3` (não `python`); desde que o Scoop passou para o `E:`, o `python3` pode resolver
-para o atalho da Microsoft Store e então o Python real responde como `python`.
+Neste PC usa-se `python3` (não `python`), instalado pelo Scoop em `C:\Users\Miguel\scoop`.
 
 | Script | O que gera | Saída típica |
 |---|---|---|
